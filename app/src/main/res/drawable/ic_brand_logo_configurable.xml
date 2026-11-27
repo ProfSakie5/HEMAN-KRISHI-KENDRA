@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CONFIGURABLE BRAND LOGO RESOURCE
+     Replace this drawable resource with HEMAN KRISHI KENDRA's official registered company logo
+     (vector or high-resolution PNG/WebP). Referenced across app header, contact, and info screens
+     without requiring Kotlin source changes. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#15511E"
+        android:pathData="M24,2 L42,9 V23 C42,34.5 34.2,43.2 24,46 C13.8,43.2 6,34.5 6,23 V9 L24,2 Z" />
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M23,11 H25 V37 H23 Z" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M24,30 C16.5,30 12.5,24.5 12.5,19 C18,19 22.5,23 24,30 Z" />
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M24,26 C31.5,26 35.5,20.5 35.5,15 C30,15 25.5,19 24,26 Z" />
+    <path
+        android:fillColor="#F4C430"
+        android:pathData="M24,18 C20.8,15.5 20.5,11.5 24,9 C27.5,11.5 27.2,15.5 24,18 Z" />
+</vector>

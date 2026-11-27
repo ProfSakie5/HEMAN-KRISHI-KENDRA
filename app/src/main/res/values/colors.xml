@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default Agricultural Forest Palette (Light) -->
+    <color name="md_theme_primary">#1B5E20</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C8E6C9</color>
+    <color name="md_theme_onPrimaryContainer">#07210A</color>
+
+    <color name="md_theme_secondary">#556347</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D8E8C5</color>
+    <color name="md_theme_onSecondaryContainer">#131F0A</color>
+
+    <color name="md_theme_tertiary">#9A6B11</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#FFE0A6</color>
+    <color name="md_theme_onTertiaryContainer">#2E1C00</color>
+
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onErrorContainer">#410002</color>
+
+    <color name="md_theme_background">#F7FAF4</color>
+    <color name="md_theme_onBackground">#181D17</color>
+    <color name="md_theme_surface">#F7FAF4</color>
+    <color name="md_theme_onSurface">#181D17</color>
+    <color name="md_theme_surfaceVariant">#DFE5D8</color>
+    <color name="md_theme_onSurfaceVariant">#43493E</color>
+    <color name="md_theme_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_surfaceContainerLow">#F1F5EE</color>
+    <color name="md_theme_surfaceContainer">#EBEFE8</color>
+    <color name="md_theme_surfaceContainerHigh">#E5EAE2</color>
+    <color name="md_theme_outline">#73796D</color>
+    <color name="md_theme_outlineVariant">#C3C9BC</color>
+
+    <!-- Dark Palette Overrides -->
+    <color name="md_theme_dark_primary">#8CD88E</color>
+    <color name="md_theme_dark_onPrimary">#00390B</color>
+    <color name="md_theme_dark_primaryContainer">#0E531A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#B8F2B8</color>
+
+    <color name="md_theme_dark_secondary">#BDCBB0</color>
+    <color name="md_theme_dark_onSecondary">#283420</color>
+    <color name="md_theme_dark_secondaryContainer">#3E4B35</color>
+    <color name="md_theme_dark_onSecondaryContainer">#D9E7CA</color>
+
+    <color name="md_theme_dark_tertiary">#F2C15A</color>
+    <color name="md_theme_dark_onTertiary">#442B00</color>
+    <color name="md_theme_dark_tertiaryContainer">#624000</color>
+    <color name="md_theme_dark_onTertiaryContainer">#FFE0A6</color>
+
+    <color name="md_theme_dark_background">#111510</color>
+    <color name="md_theme_dark_onBackground">#E2E3DC</color>
+    <color name="md_theme_dark_surface">#111510</color>
+    <color name="md_theme_dark_onSurface">#E2E3DC</color>
+    <color name="md_theme_dark_surfaceVariant">#42493E</color>
+    <color name="md_theme_dark_onSurfaceVariant">#C2C8BC</color>
+    <color name="md_theme_dark_surfaceContainerLowest">#0C100B</color>
+    <color name="md_theme_dark_surfaceContainerLow">#191D17</color>
+    <color name="md_theme_dark_surfaceContainer">#1D211B</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#272C25</color>
+    <color name="md_theme_dark_outline">#8C9387</color>
+    <color name="md_theme_dark_outlineVariant">#42493E</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_success_bg">#E6F4EA</color>
+    <color name="status_success_fg">#137333</color>
+    <color name="status_warning_bg">#FEF7E0</color>
+    <color name="status_warning_fg">#8D5B00</color>
+    <color name="status_error_bg">#FCE8E6</color>
+    <color name="status_error_fg">#B3261E</color>
+    <color name="status_info_bg">#E8F0FE</color>
+    <color name="status_info_fg">#1967D2</color>
+
+    <!-- Selectable Primary Color Palettes (Accessible Contrast) -->
+    <color name="palette_forest_primary">#1B5E20</color>
+    <color name="palette_forest_container">#C8E6C9</color>
+    <color name="palette_emerald_primary">#00695C</color>
+    <color name="palette_emerald_container">#B2DFDB</color>
+    <color name="palette_olive_primary">#4A6712</color>
+    <color name="palette_olive_container">#D9ECAA</color>
+    <color name="palette_ochre_primary">#8D5500</color>
+    <color name="palette_ochre_container">#FFDEA6</color>
+    <color name="palette_terracotta_primary">#9A3B26</color>
+    <color name="palette_terracotta_container">#FFDAD2</color>
+    <color name="palette_monsoon_primary">#005B73</color>
+    <color name="palette_monsoon_container">#BCE9F8</color>
+
+    <!-- Selectable Accent Color Palettes -->
+    <color name="accent_harvest_gold">#9A6B11</color>
+    <color name="accent_harvest_gold_container">#FFE0A6</color>
+    <color name="accent_sprout_lime">#3D6B00</color>
+    <color name="accent_sprout_lime_container">#C6F08A</color>
+    <color name="accent_copper_clay">#9C4221</color>
+    <color name="accent_copper_clay_container">#FFDBCE</color>
+    <color name="accent_irrigation_blue">#006494</color>
+    <color name="accent_irrigation_blue_container">#CBE6FF</color>
+    <color name="accent_marigold_amber">#A15C00</color>
+    <color name="accent_marigold_amber_container">#FFDCBE</color>
+    <color name="accent_deep_slate">#3F5A6A</color>
+    <color name="accent_deep_slate_container">#C7E7F9</color>
+
+    <!-- Hero Scrim -->
+    <color name="hero_scrim_start">#CC0F2B13</color>
+    <color name="hero_scrim_end">#330F2B13</color>
+</resources>

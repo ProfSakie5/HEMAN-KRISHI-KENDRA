@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ (API 33+) Monochrome adaptive icon layer for system Themed Icons support.
+     Single-color vector silhouette centered within the 66dp safe zone of the 108dp canvas.
+     Replace with HEMAN KRISHI KENDRA's official monochrome trademark silhouette when supplied. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="24"
+        android:translateY="24">
+        <!-- Shield outline emblem -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,4 L50,12 V28 C50,41 41.5,51.5 30,56 C18.5,51.5 10,41 10,28 V12 L30,4 Z M30,8.8 L14.5,15 V28 C14.5,38.4 21.1,47 30,51.1 C38.9,47 45.5,38.4 45.5,28 V15 L30,8.8 Z" />
+        <!-- Central sprouting wheat stalk and leaves -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M28.5,17 H31.5 V44 H28.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,36 C22,36 18,30 18,24 C24,24 28.5,28 30,36 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,32 C38,32 42,26 42,20 C36,20 31.5,24 30,32 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,22 C26,19 25,14 29,11 C33,14 34,19 30,22 Z" />
+    </group>
+</vector>

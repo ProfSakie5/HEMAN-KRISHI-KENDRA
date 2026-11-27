@@ -1,0 +1,6 @@
+{
+  "name": "Heman Krishi Kendra",
+  "description": "Native Android Kotlin & XML e-commerce application for Heman Krishi Kendra featuring agricultural supplies, Cash on Delivery checkout, print-ready GST PDF invoicing, and Material 3 adaptive theming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

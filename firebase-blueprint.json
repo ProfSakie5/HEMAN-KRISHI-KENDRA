@@ -1,0 +1,73 @@
+{
+  "entities": {
+    "Customer": {
+      "title": "Customer",
+      "description": "Authenticated customer profile for Heman Krishi Kendra, keyed by Firebase Auth UID. Never stores passwords, OTPs, or authentication tokens.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Authentication UID matching the document ID."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Customer full name (2 to 80 characters)."
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Verified customer mobile number in E.164 format (e.g. +919876543210)."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Optional customer email address."
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "description": "Primary street, farm, or house delivery address (4 to 300 characters)."
+        },
+        "city": {
+          "type": "string",
+          "description": "Delivery village, town, or city (2 to 80 characters)."
+        },
+        "state": {
+          "type": "string",
+          "description": "Indian state or union territory for delivery and GST place-of-supply (2 to 80 characters)."
+        },
+        "pinCode": {
+          "type": "string",
+          "description": "6-digit Indian postal PIN code."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server-assigned creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server-assigned last update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "uid",
+        "fullName",
+        "phoneNumber",
+        "deliveryAddress",
+        "city",
+        "state",
+        "pinCode",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/customers/{customerId}": {
+      "schema": {
+        "$ref": "#/entities/Customer"
+      },
+      "description": "Per-user customer profile documents keyed by Firebase Auth UID. Owner-only read, create, update, and delete."
+    }
+  }
+}

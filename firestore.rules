@@ -1,0 +1,130 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny all paths not explicitly permitted below.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Hardened Global Helpers ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // --- Validation Blueprint for Customer Profile ---
+    // Enforces strict schema, string size caps, regex formats, and forbids secrets/PII leaks.
+    function isValidCustomer(data) {
+      return data.uid is string &&
+             data.uid.size() >= 1 &&
+             data.uid.size() <= 128 &&
+             data.uid == request.auth.uid &&
+             data.fullName is string &&
+             data.fullName.size() >= 2 &&
+             data.fullName.size() <= 80 &&
+             data.phoneNumber is string &&
+             data.phoneNumber.size() >= 7 &&
+             data.phoneNumber.size() <= 20 &&
+             data.phoneNumber.matches('^\\+?[0-9]{7,18}$') &&
+             (!('email' in data) ||
+               data.email == null ||
+               (data.email is string &&
+                data.email.size() <= 120 &&
+                (data.email.size() == 0 || data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$')))) &&
+             data.deliveryAddress is string &&
+             data.deliveryAddress.size() >= 4 &&
+             data.deliveryAddress.size() <= 300 &&
+             data.city is string &&
+             data.city.size() >= 2 &&
+             data.city.size() <= 80 &&
+             data.state is string &&
+             data.state.size() >= 2 &&
+             data.state.size() <= 80 &&
+             data.pinCode is string &&
+             data.pinCode.size() == 6 &&
+             data.pinCode.matches('^[1-9][0-9]{5}$');
+    }
+
+    // --- Customers Collection (Keyed by Firebase Authentication UID) ---
+    match /customers/{customerId} {
+      // Strict owner-only document lookup; listing all customers is completely forbidden to protect PII.
+      allow get: if isSignedIn() && isValidId(customerId) && isOwner(customerId);
+      allow list: if false;
+
+      // CREATE: Enforce complete registration schema, strict key allowlist (blocks passwords/OTPs/tokens/roles),
+      // and bounded server timestamps (<= request.time).
+      allow create: if isSignedIn() &&
+                       isValidId(customerId) &&
+                       isOwner(customerId) &&
+                       incoming().keys().hasAll([
+                         'uid',
+                         'fullName',
+                         'phoneNumber',
+                         'deliveryAddress',
+                         'city',
+                         'state',
+                         'pinCode',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'uid',
+                         'fullName',
+                         'phoneNumber',
+                         'email',
+                         'deliveryAddress',
+                         'city',
+                         'state',
+                         'pinCode',
+                         'createdAt',
+                         'updatedAt'
+                       ]) &&
+                       isValidCustomer(incoming()) &&
+                       incoming().createdAt is timestamp &&
+                       incoming().createdAt <= request.time &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time;
+
+      // UPDATE: Validation helper wraps entire update; enforces immutable uid & createdAt,
+      // strict affectedKeys allowlist, and valid updatedAt timestamp.
+      allow update: if isSignedIn() &&
+                       isValidId(customerId) &&
+                       isOwner(customerId) &&
+                       isValidCustomer(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().updatedAt is timestamp &&
+                       incoming().updatedAt <= request.time &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'fullName',
+                         'phoneNumber',
+                         'email',
+                         'deliveryAddress',
+                         'city',
+                         'state',
+                         'pinCode',
+                         'updatedAt'
+                       ]);
+
+      // DELETE: Owner can delete their own customer profile during account deletion workflow.
+      allow delete: if isSignedIn() && isValidId(customerId) && isOwner(customerId);
+    }
+  }
+}

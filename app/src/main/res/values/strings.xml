@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Heman Krishi Kendra</string>
+    <string name="brand_tagline">Agricultural Products &amp; Farming Supplies</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_account">Account</string>
+
+    <!-- Home -->
+    <string name="home_search_hint">Search seeds, manure, tools, HSN…</string>
+    <string name="home_hero_badge">Cash on Delivery Only</string>
+    <string name="home_hero_title">Quality Farm &amp; Garden Supplies</string>
+    <string name="home_hero_subtitle">Browse 10 agricultural categories with transparent GST pricing and Cash on Delivery checkout.</string>
+    <string name="home_hero_cta">Explore Catalog</string>
+    <string name="home_categories_title">Shop by Category</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_featured_title">Featured Agricultural Supplies</string>
+    <string name="home_demo_banner_title">Sample Catalog Mode Active</string>
+    <string name="home_demo_banner_body">Displayed prices, stock, and business contact fields are editable sample placeholders until official HEMAN KRISHI KENDRA details are configured.</string>
+    <string name="home_demo_configure">Configure Store</string>
+
+    <!-- Catalog -->
+    <string name="catalog_title">Product Catalog</string>
+    <string name="catalog_search_hint">Search products, SKU, HSN…</string>
+    <string name="catalog_all_categories">All Categories</string>
+    <string name="catalog_filter_in_stock">In Stock Only</string>
+    <string name="catalog_filter_gst">GST Filter</string>
+    <string name="catalog_sort">Sort</string>
+    <string name="catalog_clear_filters">Reset</string>
+    <string name="catalog_empty_title">No matching products found</string>
+    <string name="catalog_empty_subtitle">Try adjusting your search query, category selection, or stock/GST filters.</string>
+
+    <!-- Product Detail -->
+    <string name="product_detail_title">Product Details</string>
+    <string name="product_add_to_cart">Add to Cart</string>
+    <string name="product_buy_now_cod">Buy Now (COD)</string>
+    <string name="product_out_of_stock">Out of Stock</string>
+    <string name="product_gst_breakdown_title">Price &amp; Tax Breakdown</string>
+    <string name="product_specs_title">Specifications &amp; Tax Details</string>
+    <string name="product_cod_note">Payment Method: Cash on Delivery (COD) only. No online payment or UPI is collected in this app. Orders are confirmed manually by the store.</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Shopping Cart</string>
+    <string name="cart_empty_title">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Browse agricultural seeds, fertilizers, tools, and irrigation supplies to add items.</string>
+    <string name="cart_browse_cta">Browse Catalog</string>
+    <string name="cart_checkout_cta">Proceed to COD Checkout</string>
+    <string name="cart_summary_title">Order &amp; Tax Summary</string>
+    <string name="cart_cod_only_badge">Cash on Delivery (COD) is the only payment method</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">COD Checkout</string>
+    <string name="checkout_customer_section">Customer Details</string>
+    <string name="checkout_address_section">Delivery Address</string>
+    <string name="checkout_change_address">Manage / Select</string>
+    <string name="checkout_payment_section">Payment Method</string>
+    <string name="checkout_cod_title">Cash on Delivery (COD) — Only Method</string>
+    <string name="checkout_cod_desc">Pay in cash upon delivery of physical agricultural goods. Payment status remains Pending until cash is collected and confirmed. No UPI, cards, wallets, or online gateways are used.</string>
+    <string name="checkout_place_order">Place COD Order</string>
+    <string name="checkout_local_notice">Local Device Mode: This order will be saved locally on this device. Multi-device sync requires configuring a store backend API.</string>
+
+    <!-- Order Confirmation -->
+    <string name="order_confirm_title">Order Placed</string>
+    <string name="order_confirm_heading">COD Order Confirmed Locally</string>
+    <string name="order_confirm_view_details">View Order &amp; GST Invoice</string>
+    <string name="order_confirm_continue">Continue Shopping</string>
+
+    <!-- Orders -->
+    <string name="orders_title">My Orders</string>
+    <string name="orders_empty_title">No orders placed yet</string>
+    <string name="orders_empty_subtitle">Your Cash on Delivery orders, status history, and GST invoices will appear here.</string>
+    <string name="order_detail_title">Order Details</string>
+    <string name="order_tracking_honesty">Status history is updated from recorded store fulfillment checkpoints. Live third-party courier GPS tracking is not connected.</string>
+    <string name="order_invoice_section">GST Tax Invoice</string>
+    <string name="order_generate_invoice">Generate GST PDF Invoice</string>
+    <string name="order_view_invoice">View Invoice PDF</string>
+    <string name="order_print_invoice">Print</string>
+    <string name="order_share_invoice">Share</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist_title">Saved Wishlist</string>
+    <string name="wishlist_empty_title">No saved items yet</string>
+    <string name="wishlist_empty_subtitle">Tap the heart icon on any product to bookmark supplies for your next season.</string>
+
+    <!-- Address Book -->
+    <string name="addresses_title">Delivery Addresses</string>
+    <string name="addresses_add">Add Delivery Address</string>
+    <string name="addresses_empty_title">No delivery addresses saved</string>
+    <string name="addresses_empty_subtitle">Add your farm, village, or home address for Cash on Delivery orders and accurate GST place-of-supply calculation.</string>
+
+    <!-- Account -->
+    <string name="account_title">My Account</string>
+    <string name="account_edit_profile">Edit Profile</string>
+    <string name="account_menu_orders">My Orders &amp; Invoices</string>
+    <string name="account_menu_wishlist">Saved Wishlist</string>
+    <string name="account_menu_addresses">Delivery Addresses</string>
+    <string name="account_menu_theme">Appearance &amp; Theme</string>
+    <string name="account_menu_contact">Contact Heman Krishi Kendra</string>
+    <string name="account_menu_privacy">Privacy Policy &amp; Data Safety</string>
+    <string name="account_menu_store_config">Store &amp; GST Configuration</string>
+
+    <!-- Theme Settings -->
+    <string name="theme_title">Appearance &amp; Theme</string>
+    <string name="theme_mode_section">Display Mode</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_dynamic_title">Android Dynamic Color (Material You)</string>
+    <string name="theme_dynamic_desc_supported">Adapt app colors to your device wallpaper on Android 12+.</string>
+    <string name="theme_dynamic_desc_unsupported">Requires Android 12 (API 31) or higher. Custom primary and accent palettes below remain fully available.</string>
+    <string name="theme_primary_section">Primary Color Palette</string>
+    <string name="theme_accent_section">Accent Color Palette</string>
+    <string name="theme_preview_section">Live Component Preview</string>
+    <string name="theme_dda_note">Note: In-app color and Light/Dark customization is an optional user preference feature. Launcher icon theming (adaptive and monochrome icons) is managed separately by the Android OS launcher and does not restrict supported system-level icon theming.</string>
+
+    <!-- Business Config -->
+    <string name="config_title">Store &amp; GST Configuration</string>
+    <string name="config_save">Save Store Configuration</string>
+    <string name="config_intro">Configure official HEMAN KRISHI KENDRA business details, GSTIN, address, contact details, shipping rules, and invoice tax point. Blank fields are never fabricated on invoices or contact screens.</string>
+
+    <!-- Contact & Privacy -->
+    <string name="contact_title">Contact Us</string>
+    <string name="privacy_title">Privacy Policy</string>
+
+    <!-- Authentication & Customer Registration -->
+    <string name="auth_welcome_back">Welcome Back</string>
+    <string name="auth_login_subtitle">Sign in to browse farm supplies, manage COD orders, and access GST tax invoices.</string>
+    <string name="auth_country_code_hint">Code</string>
+    <string name="auth_mobile_number_hint">Mobile Number</string>
+    <string name="auth_continue_otp">Continue with OTP</string>
+    <string name="auth_sending_otp">Sending OTP…</string>
+    <string name="auth_or_divider">OR</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_terms_prefix">By continuing, you agree to Heman Krishi Kendra\'s</string>
+    <string name="auth_terms_link">Terms &amp; Conditions</string>
+    <string name="auth_and">and</string>
+    <string name="auth_privacy_link">Privacy Policy</string>
+    <string name="auth_otp_title">Verify Mobile Number</string>
+    <string name="auth_otp_heading">Enter 6-Digit OTP</string>
+    <string name="auth_otp_sent_to">We sent a one-time verification code to %1$s</string>
+    <string name="auth_otp_change_number">Change Number</string>
+    <string name="auth_otp_verify_btn">Verify &amp; Continue</string>
+    <string name="auth_otp_verifying">Verifying OTP…</string>
+    <string name="auth_otp_resend_in">Resend OTP in %1$ds</string>
+    <string name="auth_otp_resend_btn">Resend OTP</string>
+    <string name="auth_reg_title">Complete Your Profile</string>
+    <string name="auth_reg_heading">Customer Registration</string>
+    <string name="auth_reg_subtitle">Tell us where to deliver your agricultural supplies and prepare accurate GST tax invoices.</string>
+    <string name="auth_reg_full_name">Full Name *</string>
+    <string name="auth_reg_mobile">Verified Mobile Number *</string>
+    <string name="auth_reg_email">Email Address (Optional)</string>
+    <string name="auth_reg_address">Delivery Address (House / Farm / Street) *</string>
+    <string name="auth_reg_city">City / Town / Village *</string>
+    <string name="auth_reg_state">State / Union Territory *</string>
+    <string name="auth_reg_pincode">6-Digit PIN Code *</string>
+    <string name="auth_reg_save_btn">Save Profile &amp; Continue</string>
+    <string name="auth_reg_saving">Saving Profile…</string>
+    <string name="auth_logout">Log Out</string>
+    <string name="auth_delete_account">Delete Account &amp; Data</string>
+    <string name="auth_security_section">Account &amp; Security</string>
+    <string name="home_inventory_title">Agricultural Product Inventory</string>
+    <string name="home_inventory_all">All Products</string>
+    <string name="home_inventory_featured">Featured</string>
+
+    <!-- Common -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_brand_logo">Heman Krishi Kendra brand logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_wishlist">Toggle wishlist</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_remove_item">Remove item</string>
+</resources>

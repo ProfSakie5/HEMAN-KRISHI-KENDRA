@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HemanKrishi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_dark_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_dark_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_dark_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_dark_onPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/md_theme_dark_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_dark_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_dark_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_dark_onSecondaryContainer</item>
+
+        <item name="colorTertiary">@color/md_theme_dark_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_dark_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_dark_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_dark_onTertiaryContainer</item>
+
+        <item name="android:colorBackground">@color/md_theme_dark_background</item>
+        <item name="colorOnBackground">@color/md_theme_dark_onBackground</item>
+        <item name="colorSurface">@color/md_theme_dark_surface</item>
+        <item name="colorOnSurface">@color/md_theme_dark_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_dark_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_dark_onSurfaceVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/md_theme_dark_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_dark_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/md_theme_dark_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_dark_surfaceContainerHigh</item>
+        <item name="colorOutline">@color/md_theme_dark_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_dark_outlineVariant</item>
+
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.HemanKrishi.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.HemanKrishi.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.HemanKrishi.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.HemanKrishi.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.HemanKrishi.TitleMedium</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <item name="materialCardViewStyle">@style/Widget.HemanKrishi.CardView</item>
+        <item name="materialButtonStyle">@style/Widget.HemanKrishi.Button</item>
+        <item name="textInputStyle">@style/Widget.HemanKrishi.TextInputLayout</item>
+    </style>
+
+    <!-- Accessible Dark Mode Primary Overlays (High contrast pastel primaries on dark surfaces) -->
+    <style name="ThemeOverlay.HemanKrishi.Primary.Forest" parent="">
+        <item name="colorPrimary">#8CD88E</item>
+        <item name="colorOnPrimary">#00390B</item>
+        <item name="colorPrimaryContainer">#0E531A</item>
+        <item name="colorOnPrimaryContainer">#B8F2B8</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Primary.Emerald" parent="">
+        <item name="colorPrimary">#7CD8CB</item>
+        <item name="colorOnPrimary">#003731</item>
+        <item name="colorPrimaryContainer">#005047</item>
+        <item name="colorOnPrimaryContainer">#A7F4E8</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Primary.Olive" parent="">
+        <item name="colorPrimary">#B6D47A</item>
+        <item name="colorOnPrimary">#253600</item>
+        <item name="colorPrimaryContainer">#384F00</item>
+        <item name="colorOnPrimaryContainer">#D9ECAA</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Primary.Ochre" parent="">
+        <item name="colorPrimary">#FFB95C</item>
+        <item name="colorOnPrimary">#4A2800</item>
+        <item name="colorPrimaryContainer">#6B3D00</item>
+        <item name="colorOnPrimaryContainer">#FFDEA6</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Primary.Terracotta" parent="">
+        <item name="colorPrimary">#FFB4A4</item>
+        <item name="colorOnPrimary">#5F1606</item>
+        <item name="colorPrimaryContainer">#7D2915</item>
+        <item name="colorOnPrimaryContainer">#FFDAD2</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Primary.Monsoon" parent="">
+        <item name="colorPrimary">#83D2EC</item>
+        <item name="colorOnPrimary">#003545</item>
+        <item name="colorPrimaryContainer">#004D62</item>
+        <item name="colorOnPrimaryContainer">#BCE9F8</item>
+    </style>
+
+    <!-- Accessible Dark Mode Accent Overlays -->
+    <style name="ThemeOverlay.HemanKrishi.Accent.HarvestGold" parent="">
+        <item name="colorTertiary">#F2C15A</item>
+        <item name="colorOnTertiary">#442B00</item>
+        <item name="colorTertiaryContainer">#624000</item>
+        <item name="colorOnTertiaryContainer">#FFE0A6</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Accent.SproutLime" parent="">
+        <item name="colorTertiary">#A9D86B</item>
+        <item name="colorOnTertiary">#1F3700</item>
+        <item name="colorTertiaryContainer">#2E5000</item>
+        <item name="colorOnTertiaryContainer">#C6F08A</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Accent.CopperClay" parent="">
+        <item name="colorTertiary">#FFB59B</item>
+        <item name="colorOnTertiary">#5C1900</item>
+        <item name="colorTertiaryContainer">#7D2C0D</item>
+        <item name="colorOnTertiaryContainer">#FFDBCE</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Accent.IrrigationBlue" parent="">
+        <item name="colorTertiary">#8ECEFF</item>
+        <item name="colorOnTertiary">#00344F</item>
+        <item name="colorTertiaryContainer">#004B71</item>
+        <item name="colorOnTertiaryContainer">#CBE6FF</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Accent.MarigoldAmber" parent="">
+        <item name="colorTertiary">#FFB870</item>
+        <item name="colorOnTertiary">#4D2600</item>
+        <item name="colorTertiaryContainer">#6D3A00</item>
+        <item name="colorOnTertiaryContainer">#FFDCBE</item>
+    </style>
+
+    <style name="ThemeOverlay.HemanKrishi.Accent.DeepSlate" parent="">
+        <item name="colorTertiary">#A3CDE2</item>
+        <item name="colorOnTertiary">#083546</item>
+        <item name="colorTertiaryContainer">#244B5D</item>
+        <item name="colorOnTertiaryContainer">#C7E7F9</item>
+    </style>
+</resources>
